@@ -330,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0162-find-peak-element) |
+| [0164-maximum-gap](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0169-majority-element) |
 | [0174-dungeon-game](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0174-dungeon-game) |
@@ -774,6 +775,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0147-insertion-sort-list) |
+| [0164-maximum-gap](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -1171,6 +1173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Pigeonhole Principle
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0164-maximum-gap) |
 | [0523-continuous-subarray-sum](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0523-continuous-subarray-sum) |
 ## Binary Indexed Tree
 |  |
@@ -1242,4 +1245,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0169-majority-element) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/sudheerimmidisetti/Leetcode/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
